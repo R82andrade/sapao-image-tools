@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sapao-image-tools"
+version = "0.1.0"
+description = "Pacote simples de processamento de imagens em Python (redimensionar, tons de cinza, blur, brilho/contraste, rotação, recorte e binarização)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    { name = "Rodrigo Andrade" },
+]
+keywords = ["imagem", "processamento-de-imagens", "pillow", "python", "dio"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+    "Pillow>=9.0",
+    "numpy>=1.22",
+]
+
+[project.urls]
+Homepage = "https://github.com/R82andrade/sapao-image-tools"
+
+[tool.setuptools.packages.find]
+include = ["sapao_image_tools*"]
